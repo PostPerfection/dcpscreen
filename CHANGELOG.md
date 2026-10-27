@@ -8,6 +8,7 @@
 - "Require HDCP for encrypted content" works on Windows. It asks Output Protection Manager to turn HDCP on for every output of the player window's monitor, plays encrypted content only when they all read it on, and checks again every 2 s. macOS still shows the setting as not supported.
 - When a composition carries Atmos on every reel, the player's controls show a Sound button beside Subtitles, "Sound: Atmos" or "Sound: Main", which switches between the Atmos and the main sound while it plays, with no pause or seek, for this and the following compositions. The level meter shows the channels of the track that plays.
 - Settings has a Level meter for the player, off by default. While it is on, the player window shows a bar per channel of the playing composition in its top right corner, which stays while the controls fade out. While it is off the player computes no levels.
+- Verify checks every frame of a DCP Atmos track against ST 2098-2, ST 429-18 and RDD 57 IAB Application Profile 1, and of an IMP IAB track against ST 2098-2 and ST 2067-201, with one note per finding and a summary of the track.
 
 ## [0.1.1] - 2026-10-15
 
