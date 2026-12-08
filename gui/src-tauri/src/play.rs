@@ -183,6 +183,7 @@ mod tests {
     };
     use chrono::{DateTime, Duration, SubsecRound, Utc};
     use guikit::preview::screening_runner::{PlayerStatus, RunnerPlayer, ScreeningRun};
+    use guikit::preview::PlayState;
     use postkit::grok_player::SourceOptions;
     use postkit::screening_playlist::{PlaylistRow, RowItem, ScreeningPlaylist};
     use serde_json::json;
@@ -459,7 +460,12 @@ mod tests {
     }
 
     impl RunnerPlayer for RecordingPlayer {
-        fn load(&self, source: &Path, options: SourceOptions) -> Result<(), String> {
+        fn load(
+            &self,
+            source: &Path,
+            options: SourceOptions,
+            _play_state: PlayState,
+        ) -> Result<(), String> {
             self.status.borrow_mut().source = Some(source.display().to_string());
             self.loads
                 .borrow_mut()

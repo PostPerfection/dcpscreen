@@ -13,7 +13,7 @@
 ## [0.1.1] - 2026-10-15
 
 ### Changed
-- Built against grok v20.4.17.
+- Built against grok v21.2.0, whose library is `libgrokj2k.so.3` on Linux and `libgrokj2k.3.dylib` on macOS. The packages carry and load it under that name.
 
 ## [0.1.0] - 2026-10-15
 

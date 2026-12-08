@@ -18,7 +18,7 @@ LICENCE_SOURCE="$ARCHIVE_ROOT/THIRD-PARTY-LICENSES"
 LICENCE_NAME="THIRD-PARTY-LICENSES-ffmpeg-mpv.txt"
 UBUNTU_RUNTIME_PACKAGES="$ARCHIVE_ROOT/ubuntu-24.04-runtime-packages.txt"
 LINUX_CONFIG="$ROOT/gui/src-tauri/tauri.linux.conf.json"
-STAGED_GROK_LIBRARY="$ROOT/gui/src-tauri/libgrokj2k.1.dylib"
+STAGED_GROK_LIBRARY="$ROOT/gui/src-tauri/libgrokj2k.3.dylib"
 INSTALLED_LIBRARY_DIRECTORY="/usr/lib/dcpscreen"
 INSTALLED_LICENCE="/usr/share/doc/dcpscreen/$LICENCE_NAME"
 # glibc, libgcc and libstdc++ come with every Fedora install

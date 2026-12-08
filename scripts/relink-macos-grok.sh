@@ -5,7 +5,7 @@ shopt -s nullglob
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 TAURI_DIR="${ROOT}/gui/src-tauri"
-DYLIB_NAME="libgrokj2k.1.dylib"
+DYLIB_NAME="libgrokj2k.3.dylib"
 INSTALL_NAME="@executable_path/../Frameworks/${DYLIB_NAME}"
 FRAMEWORKS_RPATH="@executable_path/../Frameworks"
 STAGING_DIRECTORY="${TAURI_DIR}/homebrew-libraries"

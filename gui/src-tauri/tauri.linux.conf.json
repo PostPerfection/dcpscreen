@@ -10,7 +10,7 @@
           "libcurl4t64"
         ],
         "files": {
-          "/usr/lib/dcpscreen/libgrokj2k.so.1": "libgrokj2k.so.1"
+          "/usr/lib/dcpscreen/libgrokj2k.so.3": "libgrokj2k.so.3"
         }
       },
       "rpm": {
@@ -19,7 +19,7 @@
           "libcurl.so.4()(64bit)"
         ],
         "files": {
-          "/usr/lib/dcpscreen/libgrokj2k.so.1": "libgrokj2k.so.1"
+          "/usr/lib/dcpscreen/libgrokj2k.so.3": "libgrokj2k.so.3"
         }
       }
     }
