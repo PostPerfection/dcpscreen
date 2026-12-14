@@ -188,7 +188,7 @@ version = "1.1.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "76a5cf9d05ffa9c878c447b33b069605e890ebcd36d2761f86367873c2ecaa7f"
 dependencies = [
- "windows-sys 0.61.2",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -199,7 +199,7 @@ checksum = "2c2d00c1b2d84cef823d89d4da02ad8ff1e76c969e029da990b40f16dc834221"
 dependencies = [
  "anstyle",
  "once_cell_polyfill",
- "windows-sys 0.61.2",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -1386,7 +1386,7 @@ dependencies = [
  "libc",
  "option-ext",
  "redox_users",
- "windows-sys 0.61.2",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -1659,7 +1659,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
 dependencies = [
  "libc",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -1921,7 +1921,7 @@ dependencies = [
 [[package]]
 name = "g2g-core"
 version = "0.21.0"
-source = "git+https://github.com/Glass2GlassHQ/glass2glass.git#c28dbcc92e6c39bdc6624f4d41b45b213aceb9e7"
+source = "git+https://github.com/Glass2GlassHQ/glass2glass.git#ca23d05c625727db9a18080fbafac4a775e59439"
 dependencies = [
  "loom",
  "portable-atomic",
@@ -1932,7 +1932,7 @@ dependencies = [
 [[package]]
 name = "g2g-mcu"
 version = "0.21.0"
-source = "git+https://github.com/Glass2GlassHQ/glass2glass.git#c28dbcc92e6c39bdc6624f4d41b45b213aceb9e7"
+source = "git+https://github.com/Glass2GlassHQ/glass2glass.git#ca23d05c625727db9a18080fbafac4a775e59439"
 dependencies = [
  "embedded-hal",
  "g2g-core",
@@ -1942,7 +1942,7 @@ dependencies = [
 [[package]]
 name = "g2g-player"
 version = "0.21.0"
-source = "git+https://github.com/Glass2GlassHQ/glass2glass.git#c28dbcc92e6c39bdc6624f4d41b45b213aceb9e7"
+source = "git+https://github.com/Glass2GlassHQ/glass2glass.git#ca23d05c625727db9a18080fbafac4a775e59439"
 dependencies = [
  "g2g-core",
  "g2g-plugins",
@@ -1952,7 +1952,7 @@ dependencies = [
 [[package]]
 name = "g2g-plugins"
 version = "0.21.0"
-source = "git+https://github.com/Glass2GlassHQ/glass2glass.git#c28dbcc92e6c39bdc6624f4d41b45b213aceb9e7"
+source = "git+https://github.com/Glass2GlassHQ/glass2glass.git#ca23d05c625727db9a18080fbafac4a775e59439"
 dependencies = [
  "ab_glyph",
  "brotli",
@@ -2564,7 +2564,7 @@ dependencies = [
  "js-sys",
  "log",
  "wasm-bindgen",
- "windows-core 0.62.2",
+ "windows-core 0.61.2",
 ]
 
 [[package]]
@@ -3286,7 +3286,7 @@ dependencies = [
  "png 0.18.1",
  "serde",
  "thiserror 2.0.21",
- "windows-sys 0.61.2",
+ "windows-sys 0.60.2",
 ]
 
 [[package]]
@@ -3400,7 +3400,7 @@ version = "0.50.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7957b9740744892f114936ab4a57b3f487491bbeafaf8083688b16841a4240e5"
 dependencies = [
- "windows-sys 0.61.2",
+ "windows-sys 0.59.0",
 ]
 
 [[package]]
@@ -4677,7 +4677,7 @@ dependencies = [
  "errno",
  "libc",
  "linux-raw-sys 0.12.1",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -5122,7 +5122,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c3d1e2c7f27f8d4cb10542a02c49005dbd6e93095799d6f3be745fae9f8fedd4"
 dependencies = [
  "libc",
- "windows-sys 0.61.2",
+ "windows-sys 0.60.2",
 ]
 
 [[package]]
@@ -5744,7 +5744,7 @@ dependencies = [
  "getrandom 0.3.4",
  "once_cell",
  "rustix",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -6132,7 +6132,7 @@ dependencies = [
  "png 0.18.1",
  "serde",
  "thiserror 2.0.21",
- "windows-sys 0.61.2",
+ "windows-sys 0.60.2",
 ]
 
 [[package]]
@@ -6571,7 +6571,7 @@ version = "0.1.11"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22"
 dependencies = [
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -6592,7 +6592,7 @@ dependencies = [
  "objc2-foundation",
  "objc2-quartz-core",
  "raw-window-handle",
- "windows-sys 0.61.2",
+ "windows-sys 0.60.2",
  "windows-version",
 ]
 
