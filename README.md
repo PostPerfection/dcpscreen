@@ -10,7 +10,7 @@ Linux only for now. The submodules come first:
 git submodule update --init --recursive
 ```
 
-Grok (libgrokj2k), FFmpeg and libmpv must be discoverable by pkg-config at build time, as for the wizards:
+Grok (libgrokj2k) and FFmpeg must be discoverable by pkg-config at build time, as for the wizards:
 
 ```bash
 export PKG_CONFIG_PATH="/path/to/ffmpeg-mpv/lib/pkgconfig:/path/to/grok/lib64/pkgconfig:$PKG_CONFIG_PATH"
