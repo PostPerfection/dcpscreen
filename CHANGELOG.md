@@ -14,6 +14,9 @@
 - The player no longer links libmpv, and the packages no longer carry it. They bundle the FFmpeg libraries of ffmpeg-mpv-builds v3.0.0, and the deb and rpm list ALSA themselves.
 - Builds link and packages carry FFmpeg release/9.1 with the deckard-ffmpeg library patches from ffmpeg-mpv-builds v2.0.0, in place of FFmpeg 8.1.3.
 
+### Fixed
+- The Windows player shows the picture the right way up.
+
 ## [0.1.1] - 2026-10-15
 
 ### Changed
