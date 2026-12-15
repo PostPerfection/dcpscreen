@@ -11,7 +11,7 @@
 - Verify checks every frame of a DCP Atmos track against ST 2098-2, ST 429-18 and RDD 57 IAB Application Profile 1, and of an IMP IAB track against ST 2098-2 and ST 2067-201, with one note per finding and a summary of the track.
 
 ### Changed
-- The player no longer links libmpv.
+- The player no longer links libmpv, and the packages no longer carry it. They bundle the FFmpeg libraries of ffmpeg-mpv-builds v3.0.0, and the deb and rpm list ALSA themselves.
 - Builds link and packages carry FFmpeg release/9.1 with the deckard-ffmpeg library patches from ffmpeg-mpv-builds v2.0.0, in place of FFmpeg 8.1.3.
 
 ## [0.1.1] - 2026-10-15

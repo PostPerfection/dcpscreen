@@ -6,6 +6,7 @@
     "linux": {
       "deb": {
         "depends": [
+          "libasound2t64",
           "libssl3t64",
           "libcurl4t64"
         ],
@@ -15,6 +16,7 @@
       },
       "rpm": {
         "depends": [
+          "libasound.so.2()(64bit)",
           "libcrypto.so.3()(64bit)",
           "libcurl.so.4()(64bit)"
         ],
