@@ -34,7 +34,7 @@ done
 # a binary linked against this dylib records whatever its id says
 install_name_tool -id "${INSTALL_NAME}" "${STAGED_DYLIB}"
 
-# the FFmpeg and mpv dylibs in Frameworks have @rpath install names
+# the FFmpeg dylibs in Frameworks have @rpath install names
 for executable in "${EXECUTABLES[@]}"
 do
     if ! otool -l "${executable}" | grep -qF "path ${FRAMEWORKS_RPATH} ("
