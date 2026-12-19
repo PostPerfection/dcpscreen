@@ -129,6 +129,7 @@ mod tests {
     use super::*;
     use crate::test_fixtures::recipient_chain;
     use guikit::preview::player_controls::{MaskPercents, Scaling, SoundLayout};
+    use postkit::grok_player::ScreenShape;
 
     #[test]
     fn settings_round_trip_with_a_certificate_that_reads() {
@@ -152,6 +153,7 @@ mod tests {
                     right: 2.5,
                 },
                 scaling: Scaling::Fill,
+                screen: ScreenShape::Scope,
             },
             player_sound: SoundControls {
                 device: Some("HDA Intel PCH".to_string()),
@@ -193,6 +195,7 @@ mod tests {
         assert_eq!(json["playerMonitor"], serde_json::json!("HDMI-1"));
         assert_eq!(json["playerPicture"]["brightness"], serde_json::json!(1.25));
         assert_eq!(json["playerPicture"]["scaling"], serde_json::json!("fill"));
+        assert_eq!(json["playerPicture"]["screen"], serde_json::json!("scope"));
         assert_eq!(
             json["playerSound"]["layout"],
             serde_json::json!("fivePointOne")

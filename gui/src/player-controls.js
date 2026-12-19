@@ -50,6 +50,7 @@ export async function fillPlayerControlFields(fields, settings, { listSoundDevic
   fields.maskLeft.value = playerPicture.masksPercent.left;
   fields.maskRight.value = playerPicture.masksPercent.right;
   fields.scaling.value = playerPicture.scaling;
+  fields.screen.value = playerPicture.screen;
   fields.soundLayout.value = playerSound.layout;
   fields.soundDelayMilliseconds.value = playerSound.delayMilliseconds;
   fields.subtitleOffsetPercent.value = playerSubtitles.offsetPercent;

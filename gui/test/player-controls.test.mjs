@@ -16,6 +16,7 @@ const FIELDS = {
   maskLeft: '0',
   maskRight: '2.5',
   scaling: 'fill',
+  screen: 'scope',
   soundDevice: '',
   soundLayout: 'fivePointOne',
   soundDelayMilliseconds: '-40',
@@ -32,7 +33,12 @@ const CONTROLS = playerControlsFromFields(FIELDS);
 
 test('the form fields become the settings the backend reads', () => {
   assert.deepEqual(CONTROLS, {
-    playerPicture: { brightness: 1.5, masksPercent: { top: 5, bottom: 5, left: 0, right: 2.5 }, scaling: 'fill' },
+    playerPicture: {
+      brightness: 1.5,
+      masksPercent: { top: 5, bottom: 5, left: 0, right: 2.5 },
+      scaling: 'fill',
+      screen: 'scope',
+    },
     playerSound: { device: null, layout: 'fivePointOne', delayMilliseconds: -40 },
     playerSubtitles: { offsetPercent: 4, colour: null },
     playerDisplayProfile: '/profiles/booth.icc',
@@ -120,14 +126,19 @@ function fakeField() {
 }
 
 function fakeFields() {
-  const names = ['displayProfile', 'brightness', 'maskTop', 'maskBottom', 'maskLeft', 'maskRight', 'scaling',
+  const names = ['displayProfile', 'brightness', 'maskTop', 'maskBottom', 'maskLeft', 'maskRight', 'scaling', 'screen',
     'soundDevice', 'soundDeviceError', 'soundLayout', 'soundDelayMilliseconds', 'subtitleOffsetPercent',
     'subtitleColourOverridden', 'subtitleColour', 'stereo', 'levelMeter', 'cpuDecodeResolution'];
   return Object.fromEntries(names.map((name) => [name, fakeField()]));
 }
 
 const SAVED = {
-  playerPicture: { brightness: 1.5, masksPercent: { top: 5, bottom: 5, left: 0, right: 2.5 }, scaling: 'fill' },
+  playerPicture: {
+    brightness: 1.5,
+    masksPercent: { top: 5, bottom: 5, left: 0, right: 2.5 },
+    scaling: 'fill',
+    screen: 'scope',
+  },
   playerSound: { device: 'HDMI 1', layout: 'fivePointOne', delayMilliseconds: -40 },
   playerSubtitles: { offsetPercent: 4, colour: '#ffcc00' },
   playerDisplayProfile: '/profiles/booth.icc',
@@ -149,6 +160,7 @@ test('a sound device list that fails still fills every field and says why under 
   assert.equal(fields.brightness.value, 1.5);
   assert.equal(fields.maskRight.value, 2.5);
   assert.equal(fields.scaling.value, 'fill');
+  assert.equal(fields.screen.value, 'scope');
   assert.equal(fields.soundLayout.value, 'fivePointOne');
   assert.equal(fields.soundDelayMilliseconds.value, -40);
   assert.equal(fields.subtitleOffsetPercent.value, 4);
