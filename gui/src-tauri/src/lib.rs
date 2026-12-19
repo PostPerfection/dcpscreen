@@ -172,12 +172,6 @@ pub fn run() {
                 },
                 PLAYER_PAGE,
             )?;
-            #[cfg(target_os = "linux")]
-            app.manage(guikit::preview::create_player_under_page(
-                app,
-                PLAYER_WINDOW_LABEL,
-            ));
-            #[cfg(not(target_os = "linux"))]
             app.manage(guikit::preview::create_player(app, PLAYER_WINDOW_LABEL));
             app.manage(guikit::preview::screening_runner::ScreeningRunner::new(
                 app.handle().clone(),
