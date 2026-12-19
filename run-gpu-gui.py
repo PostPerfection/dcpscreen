@@ -86,9 +86,9 @@ def run(*command, cwd=root):
 
 def grok_runtime_library():
     if sys.platform.startswith("linux"):
-        return "libgrokj2k.so.3"
+        return "libgrokj2k.so.4"
     if sys.platform == "darwin":
-        return "libgrokj2k.3.dylib"
+        return "libgrokj2k.4.dylib"
     if sys.platform == "win32":
         return "grokj2k.dll"
     return None
